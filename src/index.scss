@@ -1,0 +1,17 @@
+/* src/index.scss - Light & Vibrant Theme */
+
+// 1. Define your custom light theme variables
+$primary: #007BFF;   // A vibrant, professional blue
+$secondary: #6c757d;
+$light: #f8f9fa;
+$dark: #343a40;
+$body-bg: #FFFFFF;  // Clean white background
+$body-color: #212529; // Standard dark text for readability
+
+// Set the default font
+$font-family-sans-serif: "Poppins", sans-serif;
+
+// 2. Import Bootstrap's core files to build the theme
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/bootstrap";
