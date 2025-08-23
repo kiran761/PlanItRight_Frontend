@@ -1,7 +1,8 @@
 import axios from 'axios';
 import authHeader from './authHeader';
 
-const API_BASE_URL = 'http://localhost:8080/api/events';
+const API_BASE_URL = 'https://planitright-backend-1.onrender.com/api/events';
+// const API_BASE_URL = 'http://localhost:8080/api/events';
 
 const getTasksForEvent = (eventId) => {
     return axios.get(`${API_BASE_URL}/${eventId}/tasks`, { headers: authHeader() });
